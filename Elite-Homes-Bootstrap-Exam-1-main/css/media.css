@@ -1,0 +1,84 @@
+/* Small Screen */
+@media screen and (min-width:576px) {}
+
+/* Small Medium */
+@media screen and (min-width:768px) {
+
+
+    /* Main Heading */
+    .main-heading .title {
+        font-size: 36px;
+    }
+
+    /* Testimonials */
+
+    /* Carousel */
+    .testimonials .carousel-inner {
+        width: 80%;
+    }
+
+    /* Contact Section */
+    .contact .message form .btn {
+        font-size: 18px;
+    }
+}
+
+
+/* Small Large */
+@media screen and (min-width:992px) {
+
+    /* Components */
+    /* Main Heading */
+    .main-heading .title {
+        font-size: 48px;
+    }
+
+    /* Navbar */
+    header .navbar-expand-lg .navbar-nav .nav-link {
+        padding: 0;
+        position: relative;
+    }
+
+
+    .navbar-nav .nav-link:hover {
+        background-color: transparent;
+    }
+
+    .navbar-nav .nav-link.active {
+        font-weight: 600;
+    }
+
+    .navbar-nav .nav-link.active::after,
+    .navbar-nav .nav-link::after {
+        content: '';
+        position: absolute;
+        left: 0;
+        width: 0;
+        bottom: -2px;
+        height: 2px;
+        background-color: var(--mainColor);
+        transition: all 0.2s ease-in;
+    }
+
+    .navbar-nav .nav-link.active::after {
+        width: 100%;
+    }
+
+    .navbar-nav .nav-link:hover:after {
+        width: 100%;
+    }
+
+
+
+    /* Contact Section */
+
+    /* Style Position */
+    .contact::before,
+    .contact::after,
+    .contact .container::before,
+    .contact .container::after {
+        display: unset;
+    }
+
+
+}
